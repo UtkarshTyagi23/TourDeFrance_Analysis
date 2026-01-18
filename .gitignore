@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# macOS files
+.DS_Store
+
+# Logs
+*.log
+
+# SQLite database files
+*.sqlite3
+*.db
+
+# Output folders
+output/
+results/
+
+# VS Code settings
+.vscode/
+
+# Tableau backup files
+*.twb.backup
+*.twbx
+*.tde
+*.hyper
+
+# SQL dumps
+*.sql
